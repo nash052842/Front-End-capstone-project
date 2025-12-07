@@ -1,0 +1,227 @@
+[
+  {
+    "id": 1,
+    "name": "Laptop Dell XPS 13",
+    "department": "IT",
+    "qty": 10,
+    "image": "/images/laptop.jpg",
+    "description": "High-performance laptop for IT staff."
+  },
+  {
+    "id": 2,
+    "name": "Safety Gloves",
+    "department": "Quality",
+    "qty": 50,
+    "image": "/images/gloves.jpg",
+    "description": "Protective gloves for quality inspection work."
+  },
+  {
+    "id": 3,
+    "name": "Packing Tape Roll",
+    "department": "Pack House",
+    "qty": 100,
+    "image": "/images/tape.jpg",
+    "description": "Strong tape for packing boxes."
+  },
+  {
+    "id": 4,
+    "name": "Microscope Model X",
+    "department": "Microorganism Production Unit",
+    "qty": 5,
+    "image": "/images/microscope.jpg",
+    "description": "High precision microscope for microorganism research."
+  },
+  {
+    "id": 5,
+    "name": "Office Chair",
+    "department": "Admin",
+    "qty": 20,
+    "image": "/images/chair.jpg",
+    "description": "Comfortable chair for office use."
+  },
+  {
+    "id": 6,
+    "name": "PDA culture medium",
+    "department": "Quality",
+    "qty": 15,
+    "image": "/images/pda.jpg",
+    "description": "good culture medium."
+  },
+  {
+    "id": 7,
+    "name": "glass Petri Dishes",
+    "department": "Quality",
+    "qty": 200,
+    "image": "/images/petri_dishes.jpg",
+    "description": "durable glass petri dishes."
+  },
+  {
+    "id": 8,
+    "name": "spanner set",
+    "department": "estate",
+    "qty": 12,
+    "image": "/images/spanner_set.jpg",
+    "description": "strong and durable spanner set."
+  },
+  {
+    "id": 9,
+    "name": "car tyre inflator",
+    "department": "estate",
+    "qty": 8,
+    "image": "/images/car_tyre_inflator.jpg",
+    "description": "efficient car tyre inflator."
+  },
+  {
+    "id": 10,
+    "name": "office desk",
+    "department": "admin",
+    "qty": 25,
+    "image": "/images/office_desk.jpg",
+    "description": "sturdy office desk."
+  },
+  {
+    "id": 11,
+    "name": "laser printer",
+    "department": "admin",
+    "qty": 7,
+    "image": "/images/laser_printer.jpg",
+    "description": "high-speed laser printer."
+  },
+  {
+    "id": 12,
+    "name": "bubble wrap rolls",
+    "department": "pack house",
+    "qty": 60,
+    "image": "/images/bubble_wrap.jpg",
+    "description": "protective bubble wrap for packaging."
+  },
+  {
+    "id": 13,
+    "name": "label printer",
+    "department": "pack house",
+    "qty": 9,
+    "image": "/images/label_printer.jpg",
+    "description": "efficient label printer for packaging."
+  },
+  {
+    "id": 14,
+    "name": "autoclave sterilizer",
+    "department": "microorganism production unit",
+    "qty": 4,
+    "image": "/images/autoclave_sterilizer.jpg",
+    "description": "high-capacity autoclave for sterilization."
+  },
+  {
+    "id": 15,
+    "name": "steel rods",
+    "department": "estate",
+    "qty": 6,
+    "image": "/images/steel_rods.jpg",
+    "description": "durable steel rods for construction."
+  },
+  {
+    "id": 16,
+    "name": "network switch",
+    "department": "IT",
+    "qty": 14,
+    "image": "/images/network_switch.jpg",
+    "description": "high-speed network switch for office connectivity."
+  },
+  {
+    "id": 17,
+    "name": "ergonomic keyboard",
+    "department": "IT",
+    "qty": 18,
+    "image": "/images/ergonomic_keyboard.jpg",
+    "description": "comfortable ergonomic keyboard for prolonged use."
+  },
+  {
+    "id": 18,
+    "name": "fire extinguisher",
+    "department": "estate",
+    "qty": 10,
+    "image": "/images/fire_extinguisher.jpg",
+    "description": "safety fire extinguisher for emergency situations."
+  },
+  {
+    "id": 19,
+    "name": "document scanner",
+    "department": "admin",
+    "qty": 11,
+    "image": "/images/document_scanner.jpg",
+    "description": "high-resolution document scanner."
+  },
+  {
+    "id": 20,
+    "name": "stretch film rolls",
+    "department": "pack house",
+    "qty": 40,
+    "image": "/images/stretch_film.jpg",
+    "description": "durable stretch film for pallet wrapping."
+  },
+  {
+    "id": 21,
+    "name": "cooking oil",
+    "department": "canteen",
+    "qty": 3,
+    "image": "/images/cooking_oil.jpg",
+    "description": "high-quality cooking oil for the canteen."
+  },
+  {
+    "id": 22,
+    "name": "refrigerator",
+    "department": "canteen",
+    "qty": 2,
+    "image": "/images/refrigerator.jpg",
+    "description": "large capacity refrigerator for food storage."
+  },
+  {
+    "id": 23,
+    "name": "rice",
+    "department": "canteen",
+    "qty": 5,
+    "image": "/images/rice.jpg",
+    "description": "high-quality rice for the canteen."
+  },
+  {
+    "id": 24,
+    "name": "mixing bowls",
+    "department": "canteen",
+    "qty": 15,
+    "image": "/images/mixing_bowls.jpg",
+    "description": "stainless steel mixing bowls for food preparation."
+  },
+  {
+    "id": 25,
+    "name": "cutting knives",
+    "department": "canteen",
+    "qty": 20,
+    "image": "/images/cutting_knives.jpg",
+    "description": "sharp cutting knives for kitchen use."
+  },
+  {
+    "id": 26,
+    "name": "digital tally counter",
+    "department": "quality",
+    "qty": 7,
+    "image": "/images/digital_tally_counter.jpg",
+    "description": "precision digital tally counter for counting."
+  },
+  {
+    "id": 27,
+    "name": "packanging containers",
+    "department": "pack house",
+    "qty": 3,
+    "image": "/images/packaging_containers.jpg",
+    "description": "non leaking packaging containers."
+  },
+  {
+    "id": 28,
+    "name": "lubricating oil",
+    "department": "logistics",
+    "qty": 30,
+    "image": "/images/lubricating_oil.jpg",
+    "description": "high-quality lubricating oil for machinery."
+  }
+
+]

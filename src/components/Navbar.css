@@ -1,0 +1,30 @@
+.navbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  background-color: #f3f706d0;
+  padding: 5px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.nav-button {
+  background-color: white;
+  color: #e68920;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: 600;
+  text-decoration: none;
+  border: 2px solid #2f855a;
+  transition: background-color 0.3s, color 0.3s;
+  text-align: center;
+}
+
+.nav-button:hover {
+  background-color: #18b640;
+  color: white;
+}
+
+.nav-button.active {
+  background-color: #22543d;
+  color: white;
+}

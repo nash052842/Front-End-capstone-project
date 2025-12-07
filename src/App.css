@@ -1,0 +1,97 @@
+/* Root container */
+#root {
+  max-width: 1600px;
+  margin: 0 auto;
+  text-align: center;
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+
+/* Page layout */
+.page {
+  padding: 1rem;
+  min-height: 100vh;
+  background-color: #8ac1e0;
+  ;
+}
+
+/* Page headings */
+.page-heading {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #376ac2; /* green */
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+/* Page text */
+.page-text {
+  text-align: center;
+  font-size: 1rem;
+  color: #4a5568; /* gray */
+}
+
+/* Grid for products */
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+}
+
+/* Card styling */
+.card {
+  padding: 1.5rem;
+  background-color: #966969;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* Buttons */
+.button {
+  font-weight: 900;
+  border-radius: 5px;
+  padding: 0.6em 1.2em;
+  font-size: 1rem;
+  font-family: inherit;
+  background-color: #08519b;
+  color: rgb(177, 151, 151);
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.1s;
+}
+
+.button:hover {
+  background-color: #e6c044;
+  transform: scale(1.05);
+}
+
+.button:active {
+  background-color: #ccd6b5;
+  transform: scale(0.95);
+}
+
+/* Navbar */
+.navbar {
+  background-color: #43852f;
+  padding: 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  justify-content: center;
+}
+
+.navbar a {
+  padding: 0.5rem 1rem;
+  color: rgb(233, 160, 160);
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: 600;
+  background-color: #124212;
+  color: #b3ccbf;
+  border: 2px solid #e0e4ba;
+  transition: 0.2s;
+}
+
+.navbar a:hover {
+  background-color: #6592e7;
+  color: white;
+}

@@ -1,0 +1,19 @@
+.home-container {
+  padding: 3rem;
+  background-color: #b9c290;
+  min-height: 100vh;
+}
+
+.home-heading {
+  font-size: 1.875rem;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 2rem;
+  color: #2f855a;
+}
+
+.home-text {
+  text-align: center;
+  color: #4a5568;
+  font-size: 1rem;
+}

@@ -1,0 +1,35 @@
+.btn-nav {
+  background-color: rgb(226, 183, 183);
+  color: #e4b124;
+  padding: 2rem 2.5rem;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  box-shadow: 0 6px 8px rgba(0, 0, 0, 0.1);
+  border: 2px solid #e9b937;
+  transition: background-color 0.2s, color 0.2s;
+  text-align: center;
+  display: inline-block;
+  text-decoration: none;
+}
+
+.btn-nav:hover {
+  background-color: #dbba72;
+  color: white;
+  
+}
+
+.container {
+  max-width: 1280px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+.heading {
+  font-size: 2.25rem;
+  font-weight: 700;
+  text-align: center;
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+}
