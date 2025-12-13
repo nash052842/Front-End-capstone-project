@@ -1,7 +1,7 @@
 import React from "react";
 import products from "../data/products.json";
-import ProductCard from "../components/ProductCard";
-import "../App.css"; // global CSS
+import DataTable from "../components/DataTable.jsx";
+import "../App.css";
 
 export default function Canteen() {
   const canteenProducts = products.filter(
@@ -11,15 +11,12 @@ export default function Canteen() {
   return (
     <div className="page-container">
       <h1 className="page-heading">Canteen Products</h1>
-      <div className="grid grid-3">
-        {canteenProducts.length > 0 ? (
-          canteenProducts.map((product) => (
-            <ProductCard key={product.id} product={product} />
-          ))
-        ) : (
-          <p className="page-text">No products available in Canteen.</p>
-        )}
-      </div>
+
+      {canteenProducts.length > 0 ? (
+        <DataTable title="Canteen Inventory" data={canteenProducts} />
+      ) : (
+        <p className="page-text">No products available in Canteen.</p>
+      )}
     </div>
   );
 }

@@ -1,9 +1,12 @@
 import React from "react";
 import { Link, useLocation } from "react-router-dom";
-import "./Navbar.css"; // import CSS file
+import "./Navbar.css";
 
-export default function Navbar() {
+export default function Navbar({ isLoggedIn }) {
   const location = useLocation();
+
+  // Only show buttons if user is logged in
+  if (!isLoggedIn) return null;
 
   const buttons = [
     { name: "Admin", path: "/admin" },
@@ -17,6 +20,7 @@ export default function Navbar() {
     { name: "RND", path: "/rnd" },
     { name: "Logistics", path: "/logistics" },
     { name: "Order History", path: "/order-history" },
+    { name: "Products", path: "/products" },
   ];
 
   return (
